@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-15",
+  "video": "https://www.douyin.com/video/7700489887354555658",
+  "repositories": [
+    {
+      "repo": "JuliusBrussee/caveman",
+      "paths": [
+        "skills/caveman",
+        "skills/ultracave",
+        "skills/megacave"
+      ],
+      "ref": "b4ee71d557d96e3cbc14f88fa6e953a1362865f5"
+    },
+    {
+      "repo": "Leonxlnx/taste-skill",
+      "paths": [
+        "skills/taste-skill"
+      ],
+      "name": "design-taste-frontend",
+      "ref": "f6b76575f949707b4e3c37cd86cb44b0b98643e8"
+    },
+    {
+      "repo": "openai/skills",
+      "paths": [
+        "skills/.curated/playwright"
+      ],
+      "ref": "49f948faa9258a0c61caceaf225e179651397431"
+    },
+    {
+      "repo": "greensock/gsap-skills",
+      "paths": [
+        "skills/gsap-core",
+        "skills/gsap-frameworks",
+        "skills/gsap-performance",
+        "skills/gsap-plugins",
+        "skills/gsap-react",
+        "skills/gsap-scrolltrigger",
+        "skills/gsap-timeline",
+        "skills/gsap-utils"
+      ],
+      "ref": "aed9cfd3277740755f6bfc1155c7aa645403b760"
+    },
+    {
+      "repo": "hypit-ai/hypit",
+      "paths": [
+        "skills/hypit"
+      ],
+      "ref": "6bacce093695ccc2bde5aa5d7de230e9682ffa79"
+    }
+  ],
+  "skill_count": 14,
+  "installation_kind": "user-scoped skill files; no account credentials or runtimes"
+}
