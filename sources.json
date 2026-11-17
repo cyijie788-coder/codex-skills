@@ -48,6 +48,16 @@
       "ref": "6bacce093695ccc2bde5aa5d7de230e9682ffa79"
     }
   ],
-  "skill_count": 14,
-  "installation_kind": "user-scoped skill files; no account credentials or runtimes"
+  "skill_count": 15,
+  "installation_kind": "user-scoped skill files; no account credentials or runtimes",
+  "custom_skills": [
+    {
+      "name": "yiqi-auto-cover",
+      "path": "skills/yiqi-auto-cover",
+      "created": "2026-11-17",
+      "source": "User-approved Yiqi automotive cover workflow and built-in image_gen outputs",
+      "style": "White top title, red italic model name below a centered car; dark concrete interior with warm diagonal sunlight",
+      "assets_provenance": "skills/yiqi-auto-cover/references/template-provenance.md"
+    }
+  ]
 }
