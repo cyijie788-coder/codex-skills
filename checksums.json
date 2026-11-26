@@ -1729,5 +1729,12 @@
   "skills/yiqi-auto-cover/assets/apollo-pink-3x4.png": "7bd997865154151a9cf155eeda4fd706dd8cedebf9a07128695b8b4f0a7ab927",
   "skills/yiqi-auto-cover/assets/apollo-pink-4x3.png": "71316f08b17fe3c40a00ab94d90a70811cdaafe77a285a9dbb403a3b190b65fc",
   "skills/yiqi-auto-cover/references/prompt-template.md": "6f8171c31ad9de366f5e7b5495c02eec23b498ce994923476ad4d080644c17f4",
-  "skills/yiqi-auto-cover/references/template-provenance.md": "d11a6f0383a2b1ddc6a914403ae4df82197e914639e3dec75b4e301c9bc016ad"
+  "skills/yiqi-auto-cover/references/template-provenance.md": "d11a6f0383a2b1ddc6a914403ae4df82197e914639e3dec75b4e301c9bc016ad",
+  "skills/yiqi-auto-video/SKILL.md": "7d94d3754a05749a8e627ee1d51ea3b54d7ae3458a5592067a032a2eecf2cc22",
+  "skills/yiqi-auto-video/agents/openai.yaml": "ee267d8df2f3dbb35feedbd19eca0a99fc6a3298c152632671950aa3bd9c01d5",
+  "skills/yiqi-auto-video/references/production.md": "c2f11393b81c95ee6ba7fef1a45253af08ecc945a3903c45bf9ceed03927694e",
+  "skills/yiqi-auto-video/references/qa-and-repairs.md": "880a5802f1d4cef24beeca728af08208c160ea6f4d846780553c2c19cb7c9257",
+  "skills/yiqi-auto-video/references/retrospective-2026-11-14.md": "d0a31dbb9c260184c0ab891d0e267babd83d858a1e3d6a4474475110154f8151",
+  "skills/yiqi-auto-video/references/yiqi-preferences.md": "429049be9c1928bbea8a712f6d12ac47e55b8d89b1f3cad0cea8ff3055ad6896",
+  "skills/yiqi-auto-video/scripts/audit_short_shots.py": "cc3b7c9dccfcf4c57673fdce23aede3b920dcc8ab894eead237ed3f23bd44d42"
 }
