@@ -1736,5 +1736,22 @@
   "skills/yiqi-auto-video/references/qa-and-repairs.md": "880a5802f1d4cef24beeca728af08208c160ea6f4d846780553c2c19cb7c9257",
   "skills/yiqi-auto-video/references/retrospective-2026-11-14.md": "d0a31dbb9c260184c0ab891d0e267babd83d858a1e3d6a4474475110154f8151",
   "skills/yiqi-auto-video/references/yiqi-preferences.md": "429049be9c1928bbea8a712f6d12ac47e55b8d89b1f3cad0cea8ff3055ad6896",
-  "skills/yiqi-auto-video/scripts/audit_short_shots.py": "cc3b7c9dccfcf4c57673fdce23aede3b920dcc8ab894eead237ed3f23bd44d42"
+  "skills/yiqi-auto-video/scripts/audit_short_shots.py": "cc3b7c9dccfcf4c57673fdce23aede3b920dcc8ab894eead237ed3f23bd44d42",
+  "skills/视频提示词撰写/SKILL.md": "1ecc1cd8dc9811dd9faf09b7c9e8e7eaca8a86e5a7ce2fa4f6423f95861cba2c",
+  "skills/视频提示词撰写/agents/openai.yaml": "5f8ee6ab6b8bd4ce5786e15ee7b5ed0174ca7fded6522dabd6bff0828e155030",
+  "skills/视频提示词撰写/references/case-guide.md": "f8a2afdf9e38d13d9f96e3d7b798ce62a32d6a55f15b704f3debdae97f3899ce",
+  "skills/视频提示词撰写/references/conversation-lessons-2026-10-02.md": "eddfd520cc35d57b0580010faf58fc6a1fa7a58c85bd1966c8a57f9701490a87",
+  "skills/视频提示词撰写/references/editing-and-sound.md": "9077d0705d8e8821b079f33ae1ef92b8c906a51c96c1be538d6baf0299ad3913",
+  "skills/视频提示词撰写/references/examples/01-远车与反打.md": "b934374f53442db3172f15973163ed53a1a05515cb77d391936a102bba71a67e",
+  "skills/视频提示词撰写/references/examples/02-目光跟随.md": "9a75964149d35055567b31da3c4ad3a4b1f4bd3a6568401b66a30317a86ef8c5",
+  "skills/视频提示词撰写/references/examples/03-经过与转弯.md": "46647c7528cf99e9492df56b2b28a761c3ad7c8481db6bfa387f70e2f2750d1f",
+  "skills/视频提示词撰写/references/examples/04-起步与跑远.md": "acc7646bbc0cb09c0b66412abdf5b0d770f7fea2ff6aea2997c4eabd8a8ba338",
+  "skills/视频提示词撰写/references/examples/05-等待发语音.md": "f1be155340a1992d6f2bd4e1cc30e78c48e998b24702a265ed9b5d166af344a0",
+  "skills/视频提示词撰写/references/examples/06-递袋基础版.md": "f02f337ac8ec7d4bef07ffb577946dd69905951db7d6d7c48f5e64d075ebcb0e",
+  "skills/视频提示词撰写/references/examples/07-递袋站位细化版.md": "f4ef5f51a73b245f9521dee9c40120bfa2d00976ac0e5836a674498c2a38be3e",
+  "skills/视频提示词撰写/references/examples/08-捂手与问答.md": "ad0b370433b4200032cc4f2fa02de60650efde7b7248b3569697a0cd4a9ba7ac",
+  "skills/视频提示词撰写/references/long-sequence-planning.md": "8c1a1f3a0cf605dbf6a540ef1cd1b7d6d39a98de65b56f1313abfd0d7a4e6712",
+  "skills/视频提示词撰写/references/narrative-craft-and-reference-updates.md": "de1dc50b866a612fa23e87194dfe1932ac44af90b7efb024f1107b4c1f6f5e16",
+  "skills/视频提示词撰写/references/revision-and-reference-control.md": "1142472f4f89167b92a51fa0e2f88b6361b944e5d067646712c8703f5d63f5bb",
+  "skills/视频提示词撰写/references/writing-method.md": "6857393364289679a28db034f2f50c98481efe11a7488bdc32f5d742eb953f5e"
 }

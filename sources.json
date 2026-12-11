@@ -48,7 +48,7 @@
       "ref": "6bacce093695ccc2bde5aa5d7de230e9682ffa79"
     }
   ],
-  "skill_count": 16,
+  "skill_count": 17,
   "installation_kind": "user-scoped skill files; no account credentials or runtimes",
   "custom_skills": [
     {
@@ -64,6 +64,12 @@
       "path": "skills/yiqi-auto-video",
       "created": "2026-11-26",
       "source": "User-approved Yiqi automotive 4K60 Remotion video production, bilingual captions, real footage, CC0 SFX, and short-shot QA workflow"
+    },
+    {
+      "name": "视频提示词撰写",
+      "path": "skills/视频提示词撰写",
+      "source": "用户提供的 video-prompt-writing(2).zip",
+      "archive_sha256": "05e9c2f6c60bc79b60c41b1674bb07827840237f874b4d01217f7bc5f6bbd3d9"
     }
   ]
 }
