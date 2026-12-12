@@ -1,0 +1,163 @@
+{
+  "accepted_date_local": "2026-11-19",
+  "timezone": "Asia/Shanghai",
+  "user_acceptance": [
+    "可以",
+    "把这次开头的字幕特效和配音处理也更新到那个Skill里吧，以后就按这版来。",
+    "以后配音也这样配呗，这样显得有力量感，你以前那种有点死。",
+    "这以后都可以成为你的参考素材呀。"
+  ],
+  "scope": "Future yiqi-auto-video opening special captions and overall energetic, connected cloned narration; current instructions override. Do not re-render old videos automatically.",
+  "local_reference_only": true,
+  "auto_upload_authorized": false,
+  "final_video_path": "/Users/mima1234/Desktop/奕起聊车-兰博基尼大牛-开场动效与情绪精修-60帧-v5.mp4",
+  "final_video_sha256": "15e5131f04915983a429ec926ed510b9aa07390f36315a53160cbf2c9ce71d06",
+  "assistant_perceptual_listening_completed": false,
+  "physical_phone_review_completed": false,
+  "files": [
+    {
+      "file": "opening-preview.mp4",
+      "source_path": "/Users/mima1234/Desktop/视频制作/out/aventador-v5/开场预览-v5.mp4",
+      "sha256": "48e46a160cdab2e8f250536cf9d6020d9636c9793df681b4fb1759718037f919",
+      "bytes": 13129946,
+      "purpose": "Approved opening subtitle effects, mixed audio, and transition into body",
+      "contains_synthetic_voice": true,
+      "transcript": null,
+      "duration_seconds": 16.033333,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "60/1",
+          "nb_frames": "962"
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "nb_frames": "751"
+        }
+      ]
+    },
+    {
+      "file": "opening-voice-approved.wav",
+      "source_path": "/Users/mima1234/Desktop/视频制作/out/aventador-v5/qa/opening-emotional.wav",
+      "sha256": "bfd20d2d9caa12c55fa7f968f68fb2a8b64bcd1ed003f262b17dc2066cd5e28d",
+      "bytes": 1555244,
+      "purpose": "Approved clean opening performance; no music or effects",
+      "contains_synthetic_voice": true,
+      "transcript": "如果送你一台兰博基尼大牛！代价是让兄弟去 cos 兔女郎，你愿意吗？先别急着替兄弟拒绝，说不定他一直都想，只是不好意思说出来！",
+      "duration_seconds": 10.8,
+      "streams": [
+        {
+          "codec_type": "audio",
+          "codec_name": "pcm_s24le",
+          "sample_rate": "48000",
+          "channels": 1,
+          "r_frame_rate": "0/0"
+        }
+      ]
+    },
+    {
+      "file": "opening-voice-generated.wav",
+      "source_path": "/Users/mima1234/Desktop/视频制作/out/aventador-v5/emotion/excited-c.wav",
+      "sha256": "aa5672388bf22f5974f68b7038cb7f1687af7e70df62a908032729673d0ff293",
+      "bytes": 758924,
+      "purpose": "Selected generated take before final gain envelope",
+      "contains_synthetic_voice": true,
+      "transcript": "如果送你一台兰博基尼大牛！代价是让兄弟去 cos 兔女郎，你愿意吗？先别急着替兄弟拒绝，说不定他一直都想，只是不好意思说出来！",
+      "duration_seconds": 10.54,
+      "streams": [
+        {
+          "codec_type": "audio",
+          "codec_name": "pcm_s24le",
+          "sample_rate": "24000",
+          "channels": 1,
+          "r_frame_rate": "0/0"
+        }
+      ]
+    },
+    {
+      "file": "rs7-original-anchor.wav",
+      "source_path": "/Users/mima1234/Desktop/选题 文案/音色克隆-Aventador/参考音色/RS7原声参考.wav",
+      "sha256": "2bd0eca6a6abe725d0cb32a77eaa2eed47c2a0e8764788ce2a8ba223fd348efd",
+      "bytes": 351462,
+      "purpose": "Original user recording for voice identity",
+      "contains_synthetic_voice": false,
+      "transcript": "坐进车里，你会发现，它根本不是为了平庸的日常通勤而准备的。",
+      "duration_seconds": 4.88,
+      "streams": [
+        {
+          "codec_type": "audio",
+          "codec_name": "pcm_s24le",
+          "sample_rate": "24000",
+          "channels": 1,
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "original_recording_seconds": [
+        14.12,
+        19.0
+      ]
+    },
+    {
+      "file": "rs7-original-power.wav",
+      "source_path": "/Users/mima1234/Desktop/选题 文案/音色克隆-Aventador/参考音色/RS7-有力语气.wav",
+      "sha256": "bcd3fe3ed32ec5ece00bbea2d5ebb2b6daa4cea150b82b695f71e477ceb52970",
+      "bytes": 282342,
+      "purpose": "Original user recording for powerful delivery",
+      "contains_synthetic_voice": false,
+      "transcript": "引擎唤醒的那一刻，浑厚的声浪直接灌进座舱。",
+      "duration_seconds": 3.92,
+      "streams": [
+        {
+          "codec_type": "audio",
+          "codec_name": "pcm_s24le",
+          "sample_rate": "24000",
+          "channels": 1,
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "original_recording_seconds": [
+        50.8,
+        54.72
+      ]
+    },
+    {
+      "file": "rs7-power-prosody-v5.wav",
+      "source_path": "/Users/mima1234/Desktop/视频制作/out/aventador-v5/emotion/power-reference-animated.wav",
+      "sha256": "84ced6a4157abe2408e5ec49bf18b184c83c19446da05b9a89b85c9403480bb1",
+      "bytes": 177802,
+      "purpose": "V5 processed prosody input: original power reference at 1.06 tempo, +2 semitones; retain original identity anchor",
+      "contains_synthetic_voice": false,
+      "transcript": "引擎唤醒的那一刻，浑厚的声浪直接灌进座舱。",
+      "duration_seconds": 3.703292,
+      "streams": [
+        {
+          "codec_type": "audio",
+          "codec_name": "pcm_s16le",
+          "sample_rate": "24000",
+          "channels": 1,
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "processed_original_recording": true
+    },
+    {
+      "file": "opening-component.tsx.txt",
+      "sha256": "13b1f3c534822bf08c116bc298ba66702cf218ea7003ba892876b72caab10058",
+      "bytes": 3554,
+      "purpose": "Exact V5 implementation snapshot; adapt to current narration and layout"
+    },
+    {
+      "file": "opening-cues.json",
+      "sha256": "32f6b6cb3de1af49a5aff7494faeae6a0ca86c9472dd920b60745f7298a5fc4c",
+      "bytes": 7304,
+      "purpose": "Exact V5 implementation snapshot; adapt to current narration and layout"
+    }
+  ]
+}

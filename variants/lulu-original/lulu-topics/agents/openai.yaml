@@ -1,0 +1,4 @@
+interface:
+  display_name: "璐璐的家 · 选题"
+  short_description: "用家居生活中的具体困扰，把家电简报转成璐璐能拍的原创选题"
+  default_prompt: "用 $lulu-topics 给璐璐策划一条家电选题，写清给谁看以及用什么镜头回答问题。"

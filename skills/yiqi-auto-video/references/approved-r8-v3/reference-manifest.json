@@ -1,0 +1,68 @@
+{
+  "recorded_date_local": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "source_path": "/Users/mima1234/Desktop/奕起聊车作品/录音/奥迪R8-克隆配音-v3-V10与好兄弟连读/奕起聊车-奥迪R8-本人克隆配音-v3.wav",
+  "source_sha256": "eeb304d4af33bc19ef231a3dbd7aa75c2f785b52d33cbf150bf6c0d2904059e8",
+  "source_duration_seconds": 104.35,
+  "source_model_generation_sample_rate": 24000,
+  "source_delivery_sample_rate": 48000,
+  "user_acceptance": {
+    "date": "2026-11-26",
+    "reply": "可以",
+    "version": "v3"
+  },
+  "scope": "Local reference for connected narration; original RS7 remains speaker identity anchor.",
+  "local_reference_only": true,
+  "auto_upload_authorized": false,
+  "assistant_perceptual_listening_completed": false,
+  "files": [
+    {
+      "file": "v10-connected.wav",
+      "purpose": "V10代号连读和参数句表达",
+      "sha256": "2f8b871fa6b4805d1a6b333d2fe2a07b115fe330192fa7486068c4981556495f",
+      "source_interval_seconds": [
+        31.035,
+        39.835
+      ],
+      "source_sample_interval": [
+        1489680,
+        1912080
+      ],
+      "sample_rate": 48000,
+      "subtype": "PCM_24",
+      "duration_seconds": 8.8,
+      "transcript": "而且它真不是样子货。掀开后盖，里面躺着的是跟兰博基尼Huracán同一颗5.2升V10自然吸气发动机。",
+      "actual_synthesis_text": "而且它真不是样子货！掀开后盖，里面躺着的是跟兰博基尼 Huracan 同一颗五点二升V十自然吸气发动机。",
+      "candidate_id": "engine-a",
+      "speaker_anchor": "/Users/mima1234/.codex/skills/yiqi-auto-video/references/approved-aventador-v5/rs7-original-anchor.wav",
+      "prosody_reference": "/Users/mima1234/.codex/skills/yiqi-auto-video/references/approved-aventador-v5/rs7-power-prosody-v5.wav",
+      "contains_synthetic_voice": true,
+      "source_excerpt_pcm_exact": true,
+      "assistant_perceptual_listening_completed": false
+    },
+    {
+      "file": "ending-connected.wav",
+      "purpose": "好兄弟词组连读及结尾互动语气",
+      "sha256": "f53cc0b4792363ea6fc72f56611232d66156b24ef29a42a28958feca3063017f",
+      "source_interval_seconds": [
+        91.015,
+        97.575
+      ],
+      "source_sample_interval": [
+        4368720,
+        4683600
+      ],
+      "sample_rate": 48000,
+      "subtype": "PCM_24",
+      "duration_seconds": 6.56,
+      "transcript": "行了，现在再问你一遍：一台绝版V10奥迪R8，换你好兄弟单身10年，你换不换？",
+      "actual_synthesis_text": "行了，现在再问你一遍！一台绝版V十奥迪R8，换你“好兄弟”单身十年，你换不换？",
+      "candidate_id": "ending-b",
+      "speaker_anchor": "/Users/mima1234/.codex/skills/yiqi-auto-video/references/approved-aventador-v5/rs7-original-anchor.wav",
+      "prosody_reference": "/Users/mima1234/Documents/ChatGPT/New project/audio-clones/r8/revisions/connected-v3/references/connected-opening.wav",
+      "contains_synthetic_voice": true,
+      "source_excerpt_pcm_exact": true,
+      "assistant_perceptual_listening_completed": false
+    }
+  ]
+}

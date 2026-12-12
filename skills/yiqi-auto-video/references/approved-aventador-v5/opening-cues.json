@@ -1,0 +1,404 @@
+{
+  "fps": 60,
+  "canvas": [
+    1920,
+    1080
+  ],
+  "openingMap": {
+    "cuts": [],
+    "sourceEnd": 728,
+    "targetEnd": 648,
+    "rate": 1.123456790123457,
+    "removedFrames": 80
+  },
+  "font": "SourceHanSansCN-Heavy.otf",
+  "font_original_location": "/Users/mima1234/Desktop/视频制作/public/m4-green-v2/fonts/SourceHanSansCN-Heavy.otf",
+  "captions": [
+    {
+      "id": "1-0",
+      "block": 1,
+      "text": "如果送你一台",
+      "section": "开场",
+      "from": 2,
+      "to": 48,
+      "effect": "wipe",
+      "glyphs": [
+        {
+          "char": "如",
+          "at": 2
+        },
+        {
+          "char": "果",
+          "at": 7
+        },
+        {
+          "char": "送",
+          "at": 12
+        },
+        {
+          "char": "你",
+          "at": 24
+        },
+        {
+          "char": "一",
+          "at": 34
+        },
+        {
+          "char": "台",
+          "at": 41
+        }
+      ],
+      "emphasis": []
+    },
+    {
+      "id": "1-1",
+      "block": 1,
+      "text": "兰博基尼大牛",
+      "section": "开场",
+      "from": 48,
+      "to": 107,
+      "effect": "stamp",
+      "glyphs": [
+        {
+          "char": "兰",
+          "at": 48
+        },
+        {
+          "char": "博",
+          "at": 60
+        },
+        {
+          "char": "基",
+          "at": 70
+        },
+        {
+          "char": "尼",
+          "at": 76
+        },
+        {
+          "char": "大",
+          "at": 84
+        },
+        {
+          "char": "牛",
+          "at": 92
+        }
+      ],
+      "emphasis": [
+        "大牛"
+      ]
+    },
+    {
+      "id": "1-2",
+      "block": 1,
+      "text": "代价是",
+      "section": "开场",
+      "from": 107,
+      "to": 163,
+      "effect": "focus",
+      "glyphs": [
+        {
+          "char": "代",
+          "at": 107
+        },
+        {
+          "char": "价",
+          "at": 142
+        },
+        {
+          "char": "是",
+          "at": 154
+        }
+      ],
+      "emphasis": []
+    },
+    {
+      "id": "1-3",
+      "block": 1,
+      "text": "让兄弟去cos",
+      "section": "开场",
+      "from": 163,
+      "to": 220,
+      "effect": "split",
+      "glyphs": [
+        {
+          "char": "让",
+          "at": 163
+        },
+        {
+          "char": "兄",
+          "at": 172
+        },
+        {
+          "char": "弟",
+          "at": 180
+        },
+        {
+          "char": "去",
+          "at": 192
+        },
+        {
+          "char": "c",
+          "at": 202
+        },
+        {
+          "char": "o",
+          "at": 210
+        },
+        {
+          "char": "s",
+          "at": 215
+        }
+      ],
+      "emphasis": [
+        "兄弟"
+      ]
+    },
+    {
+      "id": "1-4",
+      "block": 1,
+      "text": "兔女郎",
+      "section": "开场",
+      "from": 220,
+      "to": 250,
+      "effect": "stamp",
+      "glyphs": [
+        {
+          "char": "兔",
+          "at": 220
+        },
+        {
+          "char": "女",
+          "at": 228
+        },
+        {
+          "char": "郎",
+          "at": 238
+        }
+      ],
+      "emphasis": [
+        "兔女郎"
+      ]
+    },
+    {
+      "id": "1-5",
+      "block": 1,
+      "text": "你愿意吗",
+      "section": "开场",
+      "from": 250,
+      "to": 342,
+      "effect": "stamp",
+      "glyphs": [
+        {
+          "char": "你",
+          "at": 250
+        },
+        {
+          "char": "愿",
+          "at": 276
+        },
+        {
+          "char": "意",
+          "at": 286
+        },
+        {
+          "char": "吗",
+          "at": 292
+        }
+      ],
+      "emphasis": [
+        "愿意"
+      ]
+    },
+    {
+      "id": "2-0",
+      "block": 2,
+      "text": "先别急着替兄弟拒绝",
+      "section": "拒绝与包袱",
+      "from": 342,
+      "to": 435,
+      "effect": "slide",
+      "glyphs": [
+        {
+          "char": "先",
+          "at": 342
+        },
+        {
+          "char": "别",
+          "at": 352
+        },
+        {
+          "char": "急",
+          "at": 364
+        },
+        {
+          "char": "着",
+          "at": 373
+        },
+        {
+          "char": "替",
+          "at": 384
+        },
+        {
+          "char": "兄",
+          "at": 395
+        },
+        {
+          "char": "弟",
+          "at": 403
+        },
+        {
+          "char": "拒",
+          "at": 413
+        },
+        {
+          "char": "绝",
+          "at": 422
+        }
+      ],
+      "emphasis": [
+        "兄弟",
+        "拒绝"
+      ]
+    },
+    {
+      "id": "2-1",
+      "block": 2,
+      "text": "说不定他一直都想",
+      "section": "拒绝与包袱",
+      "from": 435,
+      "to": 526,
+      "effect": "focus",
+      "glyphs": [
+        {
+          "char": "说",
+          "at": 435
+        },
+        {
+          "char": "不",
+          "at": 468
+        },
+        {
+          "char": "定",
+          "at": 475
+        },
+        {
+          "char": "他",
+          "at": 482
+        },
+        {
+          "char": "一",
+          "at": 491
+        },
+        {
+          "char": "直",
+          "at": 497
+        },
+        {
+          "char": "都",
+          "at": 504
+        },
+        {
+          "char": "想",
+          "at": 514
+        }
+      ],
+      "emphasis": []
+    },
+    {
+      "id": "2-2",
+      "block": 2,
+      "text": "只是不好意思说出来",
+      "section": "拒绝与包袱",
+      "from": 526,
+      "to": 645,
+      "effect": "split",
+      "glyphs": [
+        {
+          "char": "只",
+          "at": 526
+        },
+        {
+          "char": "是",
+          "at": 544
+        },
+        {
+          "char": "不",
+          "at": 562
+        },
+        {
+          "char": "好",
+          "at": 567
+        },
+        {
+          "char": "意",
+          "at": 572
+        },
+        {
+          "char": "思",
+          "at": 577
+        },
+        {
+          "char": "说",
+          "at": 582
+        },
+        {
+          "char": "出",
+          "at": 605
+        },
+        {
+          "char": "来",
+          "at": 613
+        }
+      ],
+      "emphasis": []
+    }
+  ],
+  "shots": [
+    {
+      "id": "v2-01",
+      "from": 0,
+      "to": 342,
+      "path": "aventador-v2/clips/01.mp4",
+      "source": "purple",
+      "sourceIn": 78.4,
+      "speed": 0.45,
+      "sourceDuration": 3.0225,
+      "transition": "cut",
+      "mask": "aventador-v2/masks/opening",
+      "oldFrom": 0,
+      "oldTo": 403,
+      "playbackRate": 1.1783625730994152,
+      "maskPlaybackRate": 1.1783625730994152
+    },
+    {
+      "id": "v2-02",
+      "from": 342,
+      "to": 526,
+      "path": "aventador-v2/clips/02.mp4",
+      "source": "purple",
+      "sourceIn": 71.8,
+      "speed": 0.7,
+      "sourceDuration": 2.403333333333333,
+      "transition": "cut",
+      "oldFrom": 403,
+      "oldTo": 609,
+      "playbackRate": 1.1107239442479717
+    },
+    {
+      "id": "v2-03",
+      "from": 526,
+      "to": 648,
+      "path": "aventador-v2/clips/03.mp4",
+      "source": "purple",
+      "sourceIn": 42.1,
+      "speed": 0.65,
+      "sourceDuration": 1.5925000000000002,
+      "transition": "wipe",
+      "oldFrom": 609,
+      "oldTo": 756,
+      "playbackRate": 1.1933585540142917
+    }
+  ],
+  "scope": "Specific V5 timing/layout/masks, not fixed future values"
+}

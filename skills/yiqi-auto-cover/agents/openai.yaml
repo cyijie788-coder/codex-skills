@@ -1,4 +1,4 @@
 interface:
   display_name: "奕起聊车封面"
-  short_description: "复用上白字下红字、居中汽车与混凝土暖光，制作多比例封面并核验保存"
+  short_description: "按上白字下红字、汽车居中与混凝土暖光制作系列封面，支持多比例和局部返修"
   default_prompt: "用 $yiqi-auto-cover 按我之前的封面样式制作这台车的封面，保留我指定的标题、车型、颜色和比例。"

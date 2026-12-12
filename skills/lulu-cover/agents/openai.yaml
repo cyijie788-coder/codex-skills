@@ -1,0 +1,4 @@
+interface:
+  display_name: "璐璐的家 · 封面"
+  short_description: "用真实房间和产品画面制作璐璐的家抖音封面，预览主页小图效果"
+  default_prompt: "用 $lulu-cover 用授权素材为璐璐的家制作一张抖音作品封面并检查缩略图。"

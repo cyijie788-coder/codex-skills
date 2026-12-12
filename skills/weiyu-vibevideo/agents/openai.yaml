@@ -1,0 +1,7 @@
+interface:
+  display_name: "喂鱼剪辑"
+  short_description: "喂鱼的独立剪辑工具包，支持直播切片、口播精剪、人后大字和圆窗关系图"
+  default_prompt: "用 $weiyu-vibevideo 处理我提供的素材。"
+
+policy:
+  allow_implicit_invocation: false

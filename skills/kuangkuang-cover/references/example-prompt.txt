@@ -1,0 +1,12 @@
+Use case: identity-preserve / style-transfer. Produce ONE exact 3:4 portrait educational-video cover, requested size 1536x2048. Image 1 is the ONLY permitted person. Preserve their actual face, hairstyle, eyewear, clothes and head direction. Image 2 is STYLE AND GEOMETRY REFERENCE ONLY; do not reuse its creator, account name, photographs or pixels. Reconstruct its design with extreme fidelity, not a redesign.
+
+Reference coordinates use a 323x430 grid; scale proportionally. Small muted rust-brown tab at x107,y0,w110,h30, rounded lower corners. Person is a centered chest-up cutout, head top around y44, head center x140, shoulders x35..285, body behind headline. Crisp white outer contour about 3px on this grid. Preserve the input person's identity and pose while adjusting placement and scale. Independently generate a very dark desaturated charcoal-blue collage of offices, industry and aerospace imagery, fine low-opacity halftone dots, satellite/earth foreground from y303 down, bottom fades near black. Upper-left background average near RGB(61,66,68), no vivid cinematic blue.
+
+Right translucent muted grey-brown strip x260,y0,w40,h280, grey-white low-opacity sans text rotated 90 degrees: SHENG XUE.
+Top tab exact Chinese text: 升学规划.
+Main headline exact text: 央国企推荐. ONE horizontal line, heavy upright blocky condensed Chinese sans, tight tracking, bounding area x15,y236,w294,h63. Match reference letterforms and visual weight. Muted pink representative RGB(243,126,148), subtle pink gradient, black downward/right shadow around 3px, no white text outline. For shorter text center it while preserving character size; do not stretch a short line across full width.
+Subtitle exact text: 普通家庭重点看. ONE line, white very bold Chinese sans, bounding area x34,y316,w255,h36, dark drop-shadow and centered alignment.
+No extra labels, symbols, numbers, watermarks, frames, platform UI or borrowed account name. Preserve reference positions, scale, text hierarchy, density and restrained palette. Only person, account wording and independent background assets change.
+
+
+局部对齐返修记录：主标题上移画高4.2%；副标题上移3.4%；人物缩至90%，发顶对齐画高10.2%。其余保持用户照片版v1。

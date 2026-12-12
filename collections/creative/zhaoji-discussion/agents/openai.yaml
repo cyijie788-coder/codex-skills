@@ -1,0 +1,4 @@
+interface:
+  display_name: "兆基探讨"
+  short_description: "结合资料与当前问题，引导兆基表达、思考并检验自己的理解。"
+  default_prompt: "用 $zhaoji-discussion 围绕本次资料和我的问题开始探讨。"

@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-12",
+  "scope": "随软件提供的功能由原应用管理。仅记录名称与可见版本。四个附开源许可的 Codex 工具另存于 collections/codex-system。",
+  "Codex": {
+    "system": [
+      "create-statusline",
+      "imagegen",
+      "match-settings-to-the-task",
+      "openai-docs",
+      "review-agent",
+      "skill-creator",
+      "skill-installer"
+    ],
+    "plugins": [
+      {
+        "source": "openai-bundled",
+        "plugin": "computer-history",
+        "version": "1.0.1002408",
+        "skills": [
+          "computer-history"
+        ]
+      },
+      {
+        "source": "openai-bundled",
+        "plugin": "visualize",
+        "version": "1.0.132",
+        "skills": [
+          "visualize"
+        ]
+      },
+      {
+        "source": "openai-curated-remote",
+        "plugin": "openai-templates",
+        "version": "0.1.1",
+        "skills": [
+          "artifact-template-analytics-dashboard",
+          "artifact-template-business-review",
+          "artifact-template-design-report",
+          "artifact-template-experiment-analysis",
+          "artifact-template-financial-budget",
+          "artifact-template-investment-committee-memo",
+          "artifact-template-legal-memorandum",
+          "artifact-template-market-trends-report",
+          "artifact-template-minimal-letterhead",
+          "artifact-template-operating-calendar",
+          "artifact-template-operating-review",
+          "artifact-template-project-kickoff",
+          "artifact-template-project-tracker",
+          "artifact-template-sales-pipeline",
+          "artifact-template-simple-dark-mode",
+          "artifact-template-simple-light-mode",
+          "artifact-template-strategy-memorandum",
+          "artifact-template-system-design",
+          "artifact-template-team-alignment",
+          "artifact-template-three-statement-forecast"
+        ]
+      },
+      {
+        "source": "openai-curated-remote",
+        "plugin": "pages",
+        "version": "0.1.47",
+        "skills": [
+          "maintain-space",
+          "manage-schedules",
+          "organize-space",
+          "page-comments",
+          "write-page"
+        ]
+      },
+      {
+        "source": "openai-curated-remote",
+        "plugin": "plugin-management",
+        "version": "0.1.2-proactive.1",
+        "skills": [
+          "plugin-management"
+        ]
+      },
+      {
+        "source": "openai-curated-remote",
+        "plugin": "sites",
+        "version": "1.2.5",
+        "skills": [
+          "sites",
+          "sites-remix"
+        ]
+      },
+      {
+        "source": "openai-curated-remote",
+        "plugin": "video-tool",
+        "version": "0.3.5",
+        "skills": [
+          "video-understanding"
+        ]
+      },
+      {
+        "source": "openai-curated-remote",
+        "plugin": "visualize",
+        "version": "1.0.131",
+        "skills": [
+          "visualize"
+        ]
+      },
+      {
+        "source": "openai-curated-remote",
+        "plugin": "work-pets",
+        "version": "0.1.6",
+        "skills": [
+          "create-pet",
+          "pets",
+          "update-pet"
+        ]
+      },
+      {
+        "source": "openai-primary-runtime",
+        "plugin": "documents",
+        "version": "26.1210.11222",
+        "skills": [
+          "documents"
+        ]
+      },
+      {
+        "source": "openai-primary-runtime",
+        "plugin": "pdf",
+        "version": "26.1210.11222",
+        "skills": [
+          "pdf"
+        ]
+      },
+      {
+        "source": "openai-primary-runtime",
+        "plugin": "presentations",
+        "version": "26.1210.11222",
+        "skills": [
+          "presentations"
+        ]
+      },
+      {
+        "source": "openai-primary-runtime",
+        "plugin": "spreadsheets",
+        "version": "26.1210.11222",
+        "skills": [
+          "excel-live-control",
+          "spreadsheets"
+        ]
+      },
+      {
+        "source": "openai-primary-runtime",
+        "plugin": "template-creator",
+        "version": "26.1210.11222",
+        "skills": [
+          "template-creator"
+        ]
+      }
+    ]
+  },
+  "Claude": [
+    "built-in-browser",
+    "chrome-browser",
+    "computer-use",
+    "consolidate-memory",
+    "deep-research",
+    "docs",
+    "docx",
+    "explain-usage",
+    "google-workspace",
+    "import-memory",
+    "morning",
+    "pdf",
+    "pptx",
+    "setup-claude",
+    "setup-cowork",
+    "skill-creator",
+    "xlsx"
+  ],
+  "Gemini": [
+    "agy-customizations",
+    "antigravity_guide",
+    "automation",
+    "conversations",
+    "generative_ui",
+    "mcp-app-development",
+    "migrate-agent-settings",
+    "migrate-workflows",
+    "native_swarm",
+    "permissioned-github",
+    "plugin",
+    "run-workflow",
+    "swarm_monitor",
+    "swarm_narrator",
+    "swarm_pane",
+    "ui-plugin-navigation"
+  ],
+  "Gemini CLI": [
+    "agy-customizations",
+    "antigravity_guide",
+    "automation",
+    "conversations",
+    "document_deliverables",
+    "generative_ui",
+    "mcp-app-development",
+    "migrate-agent-settings",
+    "migrate-workflows",
+    "native_swarm",
+    "native_swarm_coordination",
+    "permissioned-github",
+    "plugin",
+    "run-workflow",
+    "swarm_monitor",
+    "swarm_narrator",
+    "swarm_pane",
+    "ui-plugin-navigation"
+  ],
+  "Gemini IDE": [
+    "agy-customizations",
+    "antigravity_guide",
+    "automation",
+    "conversations",
+    "generative_ui",
+    "mcp-app-development",
+    "migrate-agent-settings",
+    "migrate-workflows",
+    "native_swarm",
+    "permissioned-github",
+    "plugin",
+    "run-workflow",
+    "swarm_monitor",
+    "swarm_narrator",
+    "swarm_pane",
+    "ui-plugin-navigation"
+  ],
+  "LibTV": [
+    "computer-use"
+  ],
+  "Codex desktop": [
+    "desktop-review"
+  ]
+}

@@ -1,73 +1,51 @@
-# Codex Skills 备份
+# Codex Skills 私有备份
 
-根据老麦不废话的[视频《5个神级Skill，装完Codex直接开挂！》](https://www.douyin.com/video/7700489887354555658)核对并安装，记录日期：2026-11-15。
+[查看全部技能](CATALOG.md) · [在其他 GitHub 仓库中查找](OTHER-REPOS.md) · [查看来源与版本](sources.json)
 
-原有 5 个项目共 14 个技能模块；2026-11-17 新增自用封面技能 `yiqi-auto-cover`，2026-11-26 新增汽车口播视频技能 `yiqi-auto-video`，2026-12-11 新增「视频提示词撰写」，共 17 个模块。技能文件保存在 `skills/`，来源记录在 `sources.json`，文件 SHA-256 记录在 `checksums.json`。
+2026-12-12 更新。这个仓库保存 **90 个不同名称的技能，共 98 份**。同名版本按来源分开。另有 5 个仓库已保存的 153 份入口文件，已按远端提交建立索引，不计入本仓库的数量。
 
-| 项目 | 已安装模块 | 使用示例 |
-| --- | --- | --- |
-| [Caveman](https://github.com/JuliusBrussee/caveman) | `caveman`、`ultracave`、`megacave` | `$caveman 请简洁回答，保留关键细节` |
-| [Taste Skill](https://github.com/Leonxlnx/taste-skill) | `design-taste-frontend` | `$design-taste-frontend 帮我优化汽车网站的视觉设计` |
-| [Playwright](https://github.com/openai/skills/tree/main/skills/.curated/playwright) | `playwright` | `$playwright 检查网站的交互流程` |
-| [GSAP Skills](https://github.com/greensock/gsap-skills) | `gsap-core`、`gsap-timeline`、`gsap-scrolltrigger`、`gsap-plugins`、`gsap-utils`、`gsap-react`、`gsap-performance`、`gsap-frameworks` | `$gsap-scrolltrigger 给网页加滚动动画` |
-| [Hypit](https://github.com/hypit-ai/hypit) | `hypit` | `$hypit 分析这个参考视频的镜头、字幕和节奏` |
+**本仓库包含原声、克隆配音、开场视频和飞书工作链接，请保持私有。** 两组《奕起聊车》参考素材仅授权本次私有备份，原有的本地使用约定继续有效。
 
-Caveman 的压缩模式现已拆为三个配套技能；GSAP 官方包包含八个专项技能。Taste 安装的是上游当前版本，和视频录制时的版本可能有差异。
+## 按用途查找
 
-## 奕起聊车封面（2026-11-17 新增）
+| 目录 | 份数 | 内容 |
+| --- | ---: | --- |
+| [个人 Codex 技能](skills/) | 28 | 本机个人目录的完整技能包，默认恢复这一组 |
+| [创作与调研](collections/creative/) | 11 | 奕起聊车选题和文案、框框看升学选题和脚本、IP 商业调研、人群分析、编导简历、知识库及飞书同步 |
+| [飞书](collections/feishu/skills/) | 28 | 云文档、多维表格、日历、会议、工作流等，附原始版本清单 |
+| [喂鱼剪辑](collections/weiyu-vibevideo-skills/) | 5 | 直播切片、开头、口播精剪、人后大字、圆窗关系图，附上游脚本、模板和示例 |
+| [InVideo](collections/invideo/skills/) | 11 | 本机 InVideo 插件中的视频技能 |
+| [Antigravity](collections/antigravity/skills/) | 1 | 本地化项目的插件同步工具 |
+| [Codex 开源工具](collections/codex-system/) | 4 | 附 Apache 2.0 许可的图片、文档、技能创建与安装工具 |
+| [其他版本](variants/) | 10 | Gemini、视频制作项目、璐璐的家早期包和 pupu 应用内副本 |
 
-[yiqi-auto-cover](skills/yiqi-auto-cover/SKILL.md) 保存用户确定的封面样式：上方白色标题、下方红色粗斜体车型名、完整汽车居中、车头默认朝右、混凝土室内与斜射暖光。附 4:3 和 3:4 粉色阿波罗参考模板，后续替换车型与文案时沿用版式。
-
-使用示例：`$yiqi-auto-cover 用这台车做 4:3 和 3:4 封面，上面写“太阳之神”，下面写“阿波罗IE”。`
-
-此技能已安装到本机 `~/.codex/skills/yiqi-auto-cover/`，也可随下方恢复脚本安装。模板实际尺寸是 1448×1086 和 1086×1448，未标为原生 4K；来源说明随技能保存。新技能的结构验证、模板比例与副本哈希已检查，未把生成过程的检查等同于用户审美验收。
-
-## 奕起聊车视频制作（2026-11-26 新增）
-
-[yiqi-auto-video](skills/yiqi-auto-video/SKILL.md) 保存「奕起聊车」汽车口播视频全流程规范、返修方法、`audit_short_shots.py` 短镜头审计脚本及长期偏好：
-
-- 原生 4K（3840 × 2160）60 fps 横屏制作与导出，优先启动 Remotion Studio 实时预览。
-- 全程使用真实动态视频素材（含前 10 秒开场），不用静态照片拼接替代视频。
-- 开场使用动效大字幕，正文普通字幕默认中英双语并输出中英双语 `.srt`。
-- 严禁使用合成器生成音效或 BGM；片头起始默认加入 Freesound CC0 清脆“叮”真实音效。
-- 成品交付至桌面 `奕起聊车作品/` 对应目录，更新同车型新版并核验后可清理该车型旧版，只保留最新版。
-
-## 视频提示词撰写（2026-12-11 新增）
-
-[视频提示词撰写](skills/视频提示词撰写/SKILL.md) 将剧本或分镜写成连续的视频提示词，并为每段列出所需素材。
-
-调用示例：`$视频提示词撰写 把这份分镜写成视频提示词，并列出每段需要的素材。`
-
-## 本机使用
-
-本次已安装到 `~/.codex/skills/`。在下一轮对话中可以调用这些技能。
-
-安装技能文件不等于已经配置全部执行环境：
-
-- Taste：本机已检查到 Node.js 24 和 Google Chrome。其浏览器脚本的实际执行仍以当前 Codex 可用工具与规则为准。
-- Playwright：附带官方命令包装脚本，依赖 Node/npm/npx；需要时会获取 Playwright CLI。当前 Codex 的浏览器操作优先使用可用的浏览器工具。
-- Hypit：技能与参考文档已安装。真正生成或渲染视频时，再按任务准备 `@hypit/hypit`、媒体工具及所选模型服务；本次未连接模型账户或购买额度。
-- GSAP：技能提供开发指导；实际网页项目需要时在该项目内安装 `gsap` 依赖。
+个人目录从 17 个补到 28 个。新增初晓敏汽车编导、抖音开放平台、开口配音、框框看升学封面和视频、璐璐的家四项创作技能、喂鱼剪辑入口、人群分析。[奕起聊车封面](skills/yiqi-auto-cover/SKILL.md)和[视频制作](skills/yiqi-auto-video/SKILL.md)已同步本机版本。原来的 17 项及使用说明可在[上一次备份](https://github.com/cyijie788-coder/codex-skills/tree/3dc47dbfcc3f39721ad6d55becc4d5c9f67a3b21)查阅。
 
 ## 换电脑恢复
 
-克隆此私有仓库，然后在仓库目录运行：
+用有权限的 GitHub 账号克隆仓库，在仓库根目录运行以下命令。需要 Python 3.9 或更高版本。第一步核对完整备份，第二步预览安装，最后一步才写入个人目录。
 
 ```bash
+python3 scripts/install.py --verify-only
 python3 scripts/install.py --dry-run
 python3 scripts/install.py
 ```
 
-默认安装到 `~/.codex/skills/`，或环境变量 `CODEX_HOME` 下的 `skills/`。脚本先核对完整校验和；相同版本跳过；不同版本默认拒绝覆盖。需要替换时用 `--replace`，原目录会备份到同级目录之外的 `skill-backups/`。
+默认目标为 `~/.codex/skills/`。设置了 `CODEX_HOME` 时使用其下的 `skills/`。可用 `--dest` 指定其他目录。已有相同版本会跳过，遇到不同版本会在写入前停止。明确需要替换时可加 `--replace`，脚本会把原目录移到目标目录旁的 `skill-backups/`。
+
+创作调研和飞书可按需单独恢复。其余工具包与不同版本保留各自的目录结构，默认不会安装到个人目录。
 
 ```bash
-python3 scripts/install.py --replace
+python3 scripts/install.py --group creative
+python3 scripts/install.py --group feishu
 ```
 
-## 来源与维护
+- **喂鱼剪辑**的入口位于 [weiyu-vibevideo](skills/weiyu-vibevideo/SKILL.md)。换机时将配套目录 `collections/weiyu-vibevideo-skills/` 整体复制到 `~/.local/share/weiyu-vibevideo-skills/`，按其 [README](collections/weiyu-vibevideo-skills/README.md) 配置运行环境。
+- **飞书、抖音及第三方服务**需要在新设备重新登录。工作链接沿用原账号权限。本次仅保存技能包，账号凭据、本地虚拟环境、模型、外部知识库内容和个人工程均不随包迁移。
+- **软件自带功能**可按[名称与版本清单](managed-skills.json)从原应用恢复。应用托管组件、插件市场临时缓存和依赖包里的示例未作为个人技能安装。
 
-`sources.json` 保存精确上游提交。更新时先核对上游变更，再更新对应技能、来源提交和校验和。这里保存的是可恢复快照，没有设置定时自动更新。
+## 校验与来源
 
-第三方技能及资源保留各自许可。项目级许可证保存在 `licenses/`，Playwright 的许可证位于 `skills/playwright/LICENSE.txt`；素材的来源与许可标注也保留在原始资源目录中。本仓库不重新授权这些第三方内容。
+[个人目录校验表](checksums.json)记录 1,875 个文件，[其他目录校验表](archive-checksums.json)记录 1,372 个文件，合计 3,247 个文件，采用 SHA-256。校验覆盖技能正文、配套脚本、模板和随包素材。文件一致性检查不代表每种服务均已登录或每个工作流均已运行。
 
-初始快照验收（2026-11-15）：14 个技能入口与目录名一致，附带核心脚本语法检查通过，1725 个文件的本机安装副本与备份校验和一致。没有运行网站自动化或生成视频来测试业务效果。
+第三方技能和素材沿用各自许可，详见 [licenses](licenses/)、各包内许可及[来源记录](sources.json)。喂鱼（sakuraoxo）· [weiyu-vibevideo-skills](https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills) 采用 CC BY-NC-SA 4.0，字体、音效及案例另见 [NOTICE](collections/weiyu-vibevideo-skills/NOTICE.md)。

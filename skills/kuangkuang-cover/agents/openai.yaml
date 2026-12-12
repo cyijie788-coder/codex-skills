@@ -1,0 +1,6 @@
+interface:
+  display_name: "升学封面复刻"
+  short_description: "逐项对照框框看升学封面的构图、字形、配色和人物描边，制作独立封面"
+  default_prompt: "使用 $kuangkuang-cover，按参考封面1:1对齐版式，用新人物和背景素材制作封面。"
+policy:
+  allow_implicit_invocation: false

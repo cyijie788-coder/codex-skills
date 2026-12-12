@@ -1,0 +1,64 @@
+{
+  "styleReference": {
+    "url": "https://www.douyin.com/video/7708700844899781888",
+    "creator": "框框看升学",
+    "use": "analysis only",
+    "mayEnterRender": false,
+    "sourceDimensions": [
+      2160,
+      3840
+    ],
+    "sourceFps": 30
+  },
+  "mediaSource": {
+    "url": "https://www.douyin.com/video/7662306125013912886",
+    "creator": "大北优学-董老师聊就业",
+    "title": "冷门的铁饭碗来了，别让孩子死磕公务员了",
+    "sourceDimensions": [
+      720,
+      1280
+    ],
+    "sourceFps": 30,
+    "trimSeconds": [
+      5.8,
+      22.9
+    ],
+    "use": "presenter picture and matching original audio",
+    "context": "local editing-style demonstration; source narration is not verified recruitment advice"
+  },
+  "renderAssets": [
+    {
+      "file": "public/presenter.mp4",
+      "source": "mediaSource",
+      "transform": "crop 530x530 at x95 y380; H.264",
+      "sha256": "979e6f1da317117be7989655a24ffe4be8780b09b63ab76ffe4ba87d69838eaf"
+    },
+    {
+      "file": "public/narration.wav",
+      "source": "mediaSource",
+      "transform": "48kHz PCM; same 5.8-22.9 second interval",
+      "sha256": "35ebae92c1ed470d603a0ad1de6c4d4bd8093758e2d30ac5f54247e39eac908b"
+    },
+    {
+      "file": "public/transition.wav",
+      "source": "independently generated filtered noise",
+      "duration": 0.3,
+      "sha256": "5cdbf76bb59a99d4d66e0c7c1de36c9953f176e27c6a0a0e2b0cb9c2b39d4221"
+    },
+    {
+      "file": "public/DouyinSansBold.ttf",
+      "source": "https://github.com/bytedance/fonts",
+      "license": "SIL OFL 1.1; public/DouyinSans-OFL.txt",
+      "sha256": "fbecfacdfac33982774e301073a8d357a09c698cd3134bb6ddec0f5bfc268fa1"
+    }
+  ],
+  "graphics": "independent React/CSS/SVG, seeded stars, fractal nebula; no pixels from styleReference",
+  "fonts": "system PingFang SC and bundled open-source DouyinSans",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationInFrames": 513
+  },
+  "qualityNote": "Graphics rendered at 1080x1920; presenter source is 720x1280, shown in a 424px window. Not native 4K."
+}

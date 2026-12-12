@@ -1,0 +1,6 @@
+interface:
+  display_name: "升学视频样式复刻"
+  short_description: "根据指定参考片拆解版式与动效，使用独立素材制作可编辑的 Remotion 样板"
+  default_prompt: "使用 $kuangkuang-remotion 根据参考视频重建剪辑样式，用指定的新素材生成样板。"
+policy:
+  allow_implicit_invocation: false

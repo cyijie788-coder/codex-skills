@@ -48,8 +48,8 @@
       "ref": "6bacce093695ccc2bde5aa5d7de230e9682ffa79"
     }
   ],
-  "skill_count": 17,
-  "installation_kind": "user-scoped skill files; no account credentials or runtimes",
+  "skill_count": 28,
+  "installation_kind": "Default: personal Codex skills. Optional: creative and feishu. Other collections and variants kept separate.",
   "custom_skills": [
     {
       "name": "yiqi-auto-cover",
@@ -70,6 +70,590 @@
       "path": "skills/视频提示词撰写",
       "source": "用户提供的 video-prompt-writing(2).zip",
       "archive_sha256": "05e9c2f6c60bc79b60c41b1674bb07827840237f874b4d01217f7bc5f6bbd3d9"
+    },
+    {
+      "name": "chuxiaomin-auto-director",
+      "path": "skills/chuxiaomin-auto-director",
+      "source": "初晓敏汽车编导工作流、案例、帧图及检索工具"
+    },
+    {
+      "name": "kuangkuang-cover",
+      "path": "skills/kuangkuang-cover",
+      "source": "框框看升学封面模板"
+    },
+    {
+      "name": "kuangkuang-remotion",
+      "path": "skills/kuangkuang-remotion",
+      "source": "框框看升学 Remotion 模板"
+    },
+    {
+      "name": "lulu-copy",
+      "path": "skills/lulu-copy",
+      "source": "璐璐的家文案，含飞书参考入口"
+    },
+    {
+      "name": "lulu-topics",
+      "path": "skills/lulu-topics",
+      "source": "璐璐的家选题，含飞书参考入口"
+    },
+    {
+      "name": "lulu-edit",
+      "path": "skills/lulu-edit",
+      "source": "璐璐的家剪辑，含飞书参考入口"
+    },
+    {
+      "name": "lulu-cover",
+      "path": "skills/lulu-cover",
+      "source": "璐璐的家封面，含飞书参考入口"
+    },
+    {
+      "name": "weiyu-vibevideo",
+      "path": "skills/weiyu-vibevideo",
+      "source": "喂鱼剪辑的本机入口，配套仓库见 collections/weiyu-vibevideo-skills"
+    },
+    {
+      "name": "人群分析",
+      "path": "skills/人群分析",
+      "source": "本机安装包，与下载目录内两个副本一致"
+    }
+  ],
+  "snapshot_date": "2026-12-12",
+  "previous_commit": "3dc47dbfcc3f39721ad6d55becc4d5c9f67a3b21",
+  "backup_counts": {
+    "default": 28,
+    "collections": 60,
+    "variants": 10,
+    "total_entries": 98,
+    "unique_names": 90,
+    "files_with_checksums": 3247
+  },
+  "updated_skills": [
+    "yiqi-auto-cover",
+    "yiqi-auto-video"
+  ],
+  "additional_installed": [
+    {
+      "name": "kaikou",
+      "path": "skills/kaikou",
+      "upstream": "syydaniel/kaikou",
+      "source": "本机安装版，保留本地修改和 MIT 许可"
+    },
+    {
+      "name": "douyin-open-cli",
+      "path": "skills/douyin-open-cli",
+      "source": "抖音开放平台 CLI 管理的技能文件"
+    }
+  ],
+  "collections": [
+    {
+      "path": "collections/creative",
+      "sources": [
+        {
+          "skills": [
+            "basic-business-analysis"
+          ],
+          "from": "下载的单文件 skill.md"
+        },
+        {
+          "skills": [
+            "audience-analysis"
+          ],
+          "from": "Gemini 用户技能"
+        },
+        {
+          "skills": [
+            "biz-ip-research-plan"
+          ],
+          "from": "biz-ip-research-plan-skill-20261210.zip",
+          "sha256": "4b3fa0744c02734466086135518d5feb398eeaf15ea62fce7168d713152289be"
+        },
+        {
+          "skills": [
+            "kuangkuang-script-gen",
+            "kuangkuang-topic-gen"
+          ],
+          "from": "制作skill的流程/作业，核对后的版本"
+        },
+        {
+          "skills": [
+            "zhaoji-brain",
+            "zhaoji-discussion",
+            "zhaoji-feishu-sync"
+          ],
+          "from": "奕起思维/00大脑规则/Skills"
+        },
+        {
+          "skills": [
+            "yiqi-auto-copy",
+            "yiqi-auto-topic"
+          ],
+          "from": "奕起聊车-选题与文案-Skills.zip",
+          "sha256": "1a97a6c33208831a9e3f4f32ffce02a97e2d06b677a3b68e438416fff877cfba"
+        },
+        {
+          "skills": [
+            "ip-resume-builder"
+          ],
+          "from": "ip-简历撰写-v2.zip",
+          "sha256": "9175693fcbfb5ae18a2dcabb0e1ee820ea37c02304a509039e481112ff44bfd9"
+        }
+      ]
+    },
+    {
+      "path": "collections/feishu",
+      "source": "https://open.feishu.cn",
+      "lock": "collections/feishu/skills-lock.json"
+    },
+    {
+      "path": "collections/weiyu-vibevideo-skills",
+      "repo": "sakuraoxo-clio/weiyu-vibevideo-skills",
+      "ref": "f0d5a662013b1718683a57294740e4f80236863e",
+      "author": "喂鱼（sakuraoxo）",
+      "license": "CC BY-NC-SA 4.0 + NOTICE.md",
+      "scope": "全部 571 个上游 Git 跟踪文件"
+    },
+    {
+      "path": "collections/invideo",
+      "repo": "invideoio/skills",
+      "version": "0.1.5-agy.e79acd56",
+      "source": "Gemini InVideo 插件"
+    },
+    {
+      "path": "collections/antigravity",
+      "repo": "Silas-02/antigravity-desktop-cn",
+      "ref": "77883a282e030d84a1b8252eb69c791b486e096c",
+      "source": ".agents/skills"
+    },
+    {
+      "path": "collections/codex-system",
+      "source": "本地 Codex .system 中随附 Apache License 2.0 的四个工具"
+    }
+  ],
+  "variants": {
+    "gemini": "Gemini 用户目录中的四份版本",
+    "video-workflow": "桌面视频制作项目内版本",
+    "lulu-original": "璐璐的家-四项Skills.zip，接入飞书灵感库以前",
+    "pupu-4.4.1": "pupu.app 内附 lulu-agent 1.1.2，构建清单与源仓库不同"
+  },
+  "entries": [
+    {
+      "path": "skills/caveman/SKILL.md",
+      "files": 2
+    },
+    {
+      "path": "skills/chuxiaomin-auto-director/SKILL.md",
+      "files": 15
+    },
+    {
+      "path": "skills/design-taste-frontend/SKILL.md",
+      "files": 1631
+    },
+    {
+      "path": "skills/douyin-open-cli/SKILL.md",
+      "files": 6
+    },
+    {
+      "path": "skills/gsap-core/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "skills/gsap-frameworks/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "skills/gsap-performance/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "skills/gsap-plugins/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "skills/gsap-react/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "skills/gsap-scrolltrigger/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "skills/gsap-timeline/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "skills/gsap-utils/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "skills/hypit/SKILL.md",
+      "files": 71
+    },
+    {
+      "path": "skills/kaikou/SKILL.md",
+      "files": 34
+    },
+    {
+      "path": "skills/kuangkuang-cover/SKILL.md",
+      "files": 10
+    },
+    {
+      "path": "skills/kuangkuang-remotion/SKILL.md",
+      "files": 18
+    },
+    {
+      "path": "skills/lulu-copy/SKILL.md",
+      "files": 4
+    },
+    {
+      "path": "skills/lulu-cover/SKILL.md",
+      "files": 5
+    },
+    {
+      "path": "skills/lulu-edit/SKILL.md",
+      "files": 4
+    },
+    {
+      "path": "skills/lulu-topics/SKILL.md",
+      "files": 4
+    },
+    {
+      "path": "skills/megacave/SKILL.md",
+      "files": 2
+    },
+    {
+      "path": "skills/playwright/SKILL.md",
+      "files": 9
+    },
+    {
+      "path": "skills/ultracave/SKILL.md",
+      "files": 2
+    },
+    {
+      "path": "skills/weiyu-vibevideo/SKILL.md",
+      "files": 2
+    },
+    {
+      "path": "skills/yiqi-auto-cover/SKILL.md",
+      "files": 6
+    },
+    {
+      "path": "skills/yiqi-auto-video/SKILL.md",
+      "files": 24
+    },
+    {
+      "path": "skills/人群分析/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "skills/视频提示词撰写/SKILL.md",
+      "files": 17
+    },
+    {
+      "path": "collections/creative/audience-analysis/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/creative/basic-business-analysis/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/creative/biz-ip-research-plan/SKILL.md",
+      "files": 6
+    },
+    {
+      "path": "collections/creative/ip-resume-builder/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/creative/kuangkuang-script-gen/SKILL.md",
+      "files": 2
+    },
+    {
+      "path": "collections/creative/kuangkuang-topic-gen/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/creative/yiqi-auto-copy/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/creative/yiqi-auto-topic/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/creative/zhaoji-brain/SKILL.md",
+      "files": 2
+    },
+    {
+      "path": "collections/creative/zhaoji-discussion/SKILL.md",
+      "files": 2
+    },
+    {
+      "path": "collections/creative/zhaoji-feishu-sync/SKILL.md",
+      "files": 9
+    },
+    {
+      "path": "collections/feishu/skills/lark-approval/SKILL.md",
+      "files": 17
+    },
+    {
+      "path": "collections/feishu/skills/lark-apps/SKILL.md",
+      "files": 58
+    },
+    {
+      "path": "collections/feishu/skills/lark-attendance/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/feishu/skills/lark-base/SKILL.md",
+      "files": 27
+    },
+    {
+      "path": "collections/feishu/skills/lark-calendar/SKILL.md",
+      "files": 15
+    },
+    {
+      "path": "collections/feishu/skills/lark-contact/SKILL.md",
+      "files": 4
+    },
+    {
+      "path": "collections/feishu/skills/lark-doc/SKILL.md",
+      "files": 16
+    },
+    {
+      "path": "collections/feishu/skills/lark-drive/SKILL.md",
+      "files": 61
+    },
+    {
+      "path": "collections/feishu/skills/lark-event/SKILL.md",
+      "files": 9
+    },
+    {
+      "path": "collections/feishu/skills/lark-im/SKILL.md",
+      "files": 61
+    },
+    {
+      "path": "collections/feishu/skills/lark-mail/SKILL.md",
+      "files": 36
+    },
+    {
+      "path": "collections/feishu/skills/lark-markdown/SKILL.md",
+      "files": 6
+    },
+    {
+      "path": "collections/feishu/skills/lark-meeting/SKILL.md",
+      "files": 30
+    },
+    {
+      "path": "collections/feishu/skills/lark-minutes/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/feishu/skills/lark-note/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/feishu/skills/lark-okr/SKILL.md",
+      "files": 26
+    },
+    {
+      "path": "collections/feishu/skills/lark-openapi-explorer/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/feishu/skills/lark-shared/SKILL.md",
+      "files": 7
+    },
+    {
+      "path": "collections/feishu/skills/lark-sheets/SKILL.md",
+      "files": 30
+    },
+    {
+      "path": "collections/feishu/skills/lark-skill-maker/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/feishu/skills/lark-slides/SKILL.md",
+      "files": 50
+    },
+    {
+      "path": "collections/feishu/skills/lark-task/SKILL.md",
+      "files": 19
+    },
+    {
+      "path": "collections/feishu/skills/lark-vc/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/feishu/skills/lark-vc-agent/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/feishu/skills/lark-whiteboard/SKILL.md",
+      "files": 31
+    },
+    {
+      "path": "collections/feishu/skills/lark-wiki/SKILL.md",
+      "files": 14
+    },
+    {
+      "path": "collections/feishu/skills/lark-workflow-meeting-summary/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/feishu/skills/lark-workflow-standup-report/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/weiyu-vibevideo-skills/skills/behind-word-viz/SKILL.md",
+      "files": 73
+    },
+    {
+      "path": "collections/weiyu-vibevideo-skills/skills/hook-opening/SKILL.md",
+      "files": 5
+    },
+    {
+      "path": "collections/weiyu-vibevideo-skills/skills/live-clip/SKILL.md",
+      "files": 18
+    },
+    {
+      "path": "collections/weiyu-vibevideo-skills/skills/pip-board-viz/SKILL.md",
+      "files": 71
+    },
+    {
+      "path": "collections/weiyu-vibevideo-skills/skills/remotion-cut/SKILL.md",
+      "files": 11
+    },
+    {
+      "path": "collections/invideo/skills/higgsfield-to-invideo/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/invideo/skills/hyperframes-to-invideo/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/invideo/skills/invideo/SKILL.md",
+      "files": 20
+    },
+    {
+      "path": "collections/invideo/skills/invideo-generate/SKILL.md",
+      "files": 2
+    },
+    {
+      "path": "collections/invideo/skills/invideo-media/SKILL.md",
+      "files": 2
+    },
+    {
+      "path": "collections/invideo/skills/invideo-pipeline/SKILL.md",
+      "files": 2
+    },
+    {
+      "path": "collections/invideo/skills/invideo-timeline/SKILL.md",
+      "files": 4
+    },
+    {
+      "path": "collections/invideo/skills/magnific-to-invideo/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/invideo/skills/openedit-to-invideo/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/invideo/skills/remotion-to-invideo/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/invideo/skills/runway-to-invideo/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "collections/antigravity/skills/sync-marketplace-plugins/SKILL.md",
+      "files": 2
+    },
+    {
+      "path": "collections/codex-system/imagegen/SKILL.md",
+      "files": 12
+    },
+    {
+      "path": "collections/codex-system/openai-docs/SKILL.md",
+      "files": 17
+    },
+    {
+      "path": "collections/codex-system/skill-creator/SKILL.md",
+      "files": 9
+    },
+    {
+      "path": "collections/codex-system/skill-installer/SKILL.md",
+      "files": 8
+    },
+    {
+      "path": "variants/gemini/kuangkuang-script-gen/SKILL.md",
+      "files": 2
+    },
+    {
+      "path": "variants/gemini/kuangkuang-topic-gen/SKILL.md",
+      "files": 1
+    },
+    {
+      "path": "variants/gemini/yiqi-auto-video/SKILL.md",
+      "files": 8
+    },
+    {
+      "path": "variants/gemini/yiqi-kaikou/SKILL.md",
+      "files": 110
+    },
+    {
+      "path": "variants/video-workflow/yiqi-auto-video/SKILL.md",
+      "files": 7
+    },
+    {
+      "path": "variants/lulu-original/lulu-copy/SKILL.md",
+      "files": 3
+    },
+    {
+      "path": "variants/lulu-original/lulu-cover/SKILL.md",
+      "files": 4
+    },
+    {
+      "path": "variants/lulu-original/lulu-edit/SKILL.md",
+      "files": 3
+    },
+    {
+      "path": "variants/lulu-original/lulu-topics/SKILL.md",
+      "files": 3
+    },
+    {
+      "path": "variants/pupu-4.4.1/lulu-agent/SKILL.md",
+      "files": 13
+    }
+  ],
+  "already_on_github": [
+    {
+      "repo": "cyijie788-coder/yiqi-kaikou",
+      "ref": "ff2f593305ed9ed04ddb03cfa30e7df3c05cb235",
+      "entries": 1
+    },
+    {
+      "repo": "cyijie788-coder/sound",
+      "ref": "dbb0d60e30354d898fbe7713e2be8f08966ac9d1",
+      "entries": 2
+    },
+    {
+      "repo": "cyijie788-coder/pupu",
+      "ref": "b33e4fe2b7261af5d398b661512a5965d124be79",
+      "entries": 8
+    },
+    {
+      "repo": "cyijie788-coder/video-shotcraft",
+      "ref": "226813b3e2e6a0a346358210bfa0d83b24b3a8d3",
+      "entries": 1
+    },
+    {
+      "repo": "cyijie788-coder/OpenMontage",
+      "ref": "2e003e65fa99a0f329478a2c1cdcf26bc481933a",
+      "entries": 141
     }
   ]
 }

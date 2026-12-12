@@ -1,0 +1,4 @@
+interface:
+  display_name: "璐璐的家 · 剪辑"
+  short_description: "把璐璐的家居演示剪成带口播的竖屏作品，检查节奏、动作和字幕"
+  default_prompt: "用 $lulu-edit 围绕这个家里的使用场景，为璐璐剪一段能看清动作的竖屏视频。"

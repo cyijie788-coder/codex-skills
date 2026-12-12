@@ -1,0 +1,4 @@
+interface:
+  display_name: "兆基大脑调用"
+  short_description: "从其他项目按需检索兆基大脑，用已有知识支持当前工作。"
+  default_prompt: "用 $zhaoji-brain 查找兆基大脑中能帮助当前任务的知识。"

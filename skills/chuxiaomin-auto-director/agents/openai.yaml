@@ -1,0 +1,4 @@
+interface:
+  display_name: "初晓敏风格汽车短视频编导"
+  short_description: "用初晓敏常见的现场带看剪法，制作汽车选题、口播、剪辑和封面"
+  default_prompt: "用 $chuxiaomin-auto-director 按初晓敏常见的现场带看剪法，给我做一套选题、文案、剪辑和封面。"
